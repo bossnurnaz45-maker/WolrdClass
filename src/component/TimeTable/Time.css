@@ -1,0 +1,47 @@
+.timetable {
+    width: 100%;
+    max-width: 1600px;
+    min-height: 700px;
+    margin: auto;
+    background-color: black;
+    padding: 40px 20px;
+}
+
+.timetable__container {
+    width: 100%;
+    max-width: 1130px;
+    margin: 0 auto;
+}
+
+.timetable__content {
+    background-color: white;
+    width: 100%;
+    min-height: 800px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 40px 20px;
+}
+
+.timetable__title {
+    text-align: center;
+    font-size: 32px;
+    font-weight: bold;
+    margin: 0;
+    color: #000;
+}
+
+@media (max-width: 768px) {
+    .timetable {
+        padding: 20px 15px;
+    }
+
+    .timetable__content {
+        min-height: 400px;
+        padding: 20px 15px;
+    }
+
+    .timetable__title {
+        font-size: 24px;
+    }
+}

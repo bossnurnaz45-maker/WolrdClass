@@ -1,0 +1,164 @@
+.about {
+    width: 100%;
+    max-width: 1600px;
+    min-height: 900px;
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    background-color: black;
+    padding: 120px 20px 20px;
+    margin: auto;
+}
+
+.about__content {
+    width: 652px;
+    min-height: 200px;
+    font-size: 16px;
+    line-height: 25px;
+    font-family: Arial, sans-serif;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.about__title {
+    font-size: 32px;
+    font-weight: bold;
+    margin: 0;
+    color: white;
+}
+
+.about__description {
+    margin: 0;
+    color: white;
+}
+
+.about__button {
+    position: relative;
+    padding: 10px 20px;
+    border-radius: 7px;
+    border: 1px solid #009548;
+    font-size: 14px;
+    text-transform: uppercase;
+    font-weight: 600;
+    letter-spacing: 2px;
+    background: transparent;
+    color: #fff;
+    overflow: hidden;
+    box-shadow: 0 0 0 0 transparent;
+    transition: all 0.2s ease-in;
+    cursor: pointer;
+    flex-shrink: 0;
+    width: auto;
+    height: auto;
+}
+
+.about__button:hover {
+    background: #009548;
+    box-shadow: 0 0 30px 5px rgba(0, 149, 72, 0.815);
+    transition: all 0.2s ease-out;
+}
+
+.about__button:hover::before {
+    animation: about__sh02 0.5s 0s linear;
+}
+
+.about__button::before {
+    content: '';
+    display: block;
+    width: 0px;
+    height: 86%;
+    position: absolute;
+    top: 7%;
+    left: 0%;
+    opacity: 0;
+    background: #fff;
+    box-shadow: 0 0 50px 30px #fff;
+    transform: skewX(-20deg);
+}
+
+.about__button:active {
+    box-shadow: 0 0 0 0 transparent;
+    transition: box-shadow 0.2s ease-in;
+}
+
+@keyframes about__sh02 {
+    from {
+        opacity: 0;
+        left: 0%;
+    }
+    50% {
+        opacity: 1;
+    }
+    to {
+        opacity: 0;
+        left: 100%;
+    }
+}
+
+.about__image {
+    display: block;
+}
+
+.about__image--girls {
+    width: 657px;
+    height: 400px;
+    object-fit: cover;
+    object-position: center;
+}
+
+.about__picture {
+    display: flex;
+    align-items: flex-start;
+}
+
+.about__image--girl {
+    width: 460px;
+    height: 760px;
+    object-fit: cover;
+}
+
+@media (max-width: 1400px) {
+    .about {
+        flex-direction: column;
+        align-items: center;
+        padding: 60px 20px;
+    }
+
+    .about__content {
+        width: 100%;
+        max-width: 800px;
+    }
+
+    .about__image--girls {
+        width: 100%;
+        max-width: 657px;
+    }
+
+    .about__picture {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .about__image--girl {
+        width: 100%;
+        max-width: 460px;
+        height: auto;
+    }
+}
+
+@media (max-width: 768px) {
+    .about {
+        padding: 40px 15px;
+    }
+
+    .about__content {
+        font-size: 14px;
+        line-height: 22px;
+    }
+
+    .about__title {
+        font-size: 24px;
+    }
+}
