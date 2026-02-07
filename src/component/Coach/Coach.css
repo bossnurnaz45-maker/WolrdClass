@@ -4,7 +4,6 @@
     align-items: center;
     background-color: black;
     width: 100%;
-    max-width: 1600px;
     flex-direction: column;
     padding-top: 60px;
     margin: auto;
@@ -38,7 +37,7 @@
 .coach__wrapper {
     overflow: hidden;
     width: 100%;
-    max-width: 1200px;
+    max-width: 1200px; 
     margin: 0 auto;
 }
 
@@ -47,7 +46,7 @@
     gap: 20px;
     transition: transform 0.3s ease;
     will-change: transform;
-    align-items: stretch;
+    align-items: stretch; 
 }
 
 .coach__card {

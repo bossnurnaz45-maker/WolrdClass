@@ -1,6 +1,13 @@
 import './banner.css'
 
 function Banner() {
+    const handleScrolltoPrice=(e)=>{
+        e.preventDefault()
+        const element = document.getElementById('price')
+        if(element){
+            element.scrollIntoView({behavior:'smooth',block:'start'})
+        }
+    }
     return (
         <section className="banner">
             <video
@@ -19,11 +26,13 @@ function Banner() {
                         <span className="banner__title-text">КЛУБНАЯ КАРТА ПО</span>
                         <span className="banner__title-text banner__title-text--large">СПЕЦИАЛЬНОЙ ЦЕНЕ</span>
                     </h1>
-                    <button className="banner__button">УЗНАТЬ О КЛУБНОЙ КАРТЕ!</button>
+                    <button
+                     className="banner__button"
+                     onClick={handleScrolltoPrice}>УЗНАТЬ О КЛУБНОЙ КАРТЕ!</button>
                 </div>
             </div>
         </section>
     )
 }
-
+  
 export default Banner

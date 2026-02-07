@@ -2,7 +2,7 @@ import './About.css'
 
 function About() {
     return (
-        <section className="about">
+        <section className="about" id='about'>
             <div className="about__content">
                 <h2 className="about__title">World Class Ботанический</h2>
                 <p className="about__description">Фитнес-клуб World Class Ботанический
@@ -13,7 +13,7 @@ function About() {
                     откроете для себя программы Les Mills, или же воспользуетесь услугами персонального тренера, который разработает
                     индивидуальную программу для достижения ваших целей.</p>
 
-                <button className="about__button">Присоединяйтесь к нам</button>
+                <button className="about__button"><a href="http://wa.me/87020512965" target="_blank" rel="noopener noreferrer">Присоединяйтесь к нам</a></button>
 
                 <img className="about__image about__image--girls" src="/worldClassGirls.webp" alt="World Class фитнес-клуб" />
             </div>

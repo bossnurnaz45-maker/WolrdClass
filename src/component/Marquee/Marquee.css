@@ -3,8 +3,8 @@
     background-color: #009548;
     overflow: hidden;
     white-space: nowrap;
-    padding: 15px 0;
-    margin-top: 50px;
+    padding: 30px 0;
+    
 }
 
 .marquee__content {
@@ -32,14 +32,3 @@
     }
 }
 
-@media (max-width: 768px) {
-    .marquee {
-        margin-top: 30px;
-        padding: 12px 0;
-    }
-
-    .marquee__text {
-        font-size: 14px;
-        padding-right: 30px;
-    }
-}

@@ -1,0 +1,319 @@
+.register-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #1f1f47;
+    overflow: hidden;
+    padding: 20px;
+}
+
+.register-page__blob {
+    position: absolute;
+    width: 500px;
+    height: 500px;
+    background: linear-gradient(180deg,rgba(47,184,255,.42)31.77%,#5c9df1 100%);
+    border-radius: 19% 81% 35% 65% / 23% 36% 64% 77% ;
+    transform: translate(-100px,-50px) rotate(-90deg);
+    transition: 1s;
+    animation: register-page__animate-blob 20s infinite alternate;
+}
+
+.register-page__blob:hover {
+    width: 520px;
+    height: 520px;
+    filter: blur(30px);
+    box-shadow:
+    inset  0 0 0 5px rgba(255, 255, 255, .6),
+    inset 100px 100px 0 0 #fa709a,
+    inset  200px 200px 0 0 #784ba8,
+    inset 300px 300px 0 0 #2b86c5
+}
+
+@keyframes register-page__animate-blob {
+    100%{
+        transform: translate(300px,50px) rotate(-10deg);
+        border-radius: 76% 24% 33% 67%/ 68% 55% 45% 32%;
+    }
+}
+
+.register-page__wrapper {
+    position: relative;
+    width: 400px;
+    max-height: 90vh;
+    background-color: rgba(255, 255, 255, .15);
+    box-shadow: 0 8px 32px rgba(31, 38, 135, .37);
+    border: 1px solid rgba(255, 255, 255, .18);
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow-y: auto;
+}
+
+.register-page__form {
+    width: 100%;
+    padding: 20px;
+}
+
+.register-page__title {
+    font-size: 2em;
+    color: white;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.register-page__input-box {
+    position: relative;
+    width: 100%;
+    max-width: 320px;
+    margin: 25px auto;
+    border-bottom: 2px solid #fff;
+}
+
+.register-page__input-box--password {
+    margin-bottom: 60px;
+}
+
+.register-page__label {
+    position: absolute;
+    top: 50%;
+    left: 5px;
+    transform: translateY(-50%);
+    font-size: 1em;
+    pointer-events: none;
+    color: white;
+    transition: .5s;
+}
+
+.register-page__input:focus ~ .register-page__label,
+.register-page__input:not(:placeholder-shown) ~ .register-page__label {
+    top: 5px;
+}
+
+.register-page__input {
+    width: 100%;
+    height: 50px;
+    background: transparent;
+    border: none;
+    outline: none;
+    font-size: 1em;
+    color: white;
+    padding: 0 70px 0 5px ;
+}
+
+.register-page__icon{
+    position: absolute;
+    right: 8px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: white;
+    font-style: 1.2em;
+    line-height: 57px;
+}
+
+.register-page__password-toggle {
+    position: absolute;
+    right: 40px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: white;
+    font-size: 1.2em;
+    cursor: pointer;
+    z-index: 10;
+    transition: opacity 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.register-page__password-toggle:hover {
+    opacity: 0.7;
+}
+
+.register-page__password-toggle ion-icon {
+    font-size: 20px;
+}
+
+.register-page__input-box--password {
+    margin-bottom: 60px;
+}
+
+.register-page__password-hint {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    margin-top: 10px;
+    padding: 15px;
+    background: white;
+    border-radius: 8px;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    min-width: 250px;
+    z-index: 10;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.register-page__password-hint-title {
+    color: #1a1a1a;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.register-page__password-hint-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.register-page__password-hint-item {
+    color: #666;
+    font-size: 12px;
+    margin-bottom: 5px;
+    padding-left: 20px;
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+.register-page__password-hint-item::before {
+    content: "✗";
+    position: absolute;
+    left: 0;
+    color: #ff4444;
+    transition: color 0.3s ease;
+}
+
+.register-page__password-hint-item--valid {
+    color: #4caf50;
+    font-weight: 500;
+}
+
+.register-page__password-hint-item--valid::before {
+    content: "✓";
+    color: #4caf50;
+}
+
+.register-page__button{
+    width: 100%;
+    max-width: 320px;
+    height: 45px;
+    background: #fa709a;
+    outline: none;
+    border: none;
+    border-radius: 40px;
+    font-size: 1em;
+    color: #fff;
+    font-weight: 500;
+    cursor: pointer;
+    display: block;
+    margin: 20px auto 0;
+}
+
+.register-page__login-link{
+    font-style: .9em;
+    text-align: center;
+    color: #fff;
+    margin: 20px 0 10px;
+}
+
+.register-page__login-text {
+    margin: 0;
+}
+
+.register-page__login-link-item{
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.register-page__login-link-item:hover{
+    text-decoration: underline;
+}
+
+.register-page__back-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: fixed;
+    bottom: 30px;
+    left: 30px;
+    width: 56px;
+    height: 56px;
+    margin: 0;
+    overflow: hidden;
+    outline: none;
+    background-color: transparent;
+    cursor: pointer;
+    border: 0;
+    z-index: 1000;
+    text-decoration: none;
+}
+
+.register-page__back-button ion-icon {
+    position: relative;
+    z-index: 2;
+    font-size: 24px;
+    color: #f0eeef;
+    transition: color 0.3s ease;
+}
+
+.register-page__back-button:before,
+.register-page__back-button:after {
+    content: "";
+    position: absolute;
+    border-radius: 50%;
+    inset: 7px;
+}
+
+.register-page__back-button:before {
+    border: 4px solid #f0eeef;
+    transition: opacity 0.4s cubic-bezier(0.77, 0, 0.175, 1) 80ms,
+        transform 0.5s cubic-bezier(0.455, 0.03, 0.515, 0.955) 80ms;
+}
+
+.register-page__back-button:after {
+    border: 4px solid #96daf0;
+    transform: scale(1.3);
+    transition: opacity 0.4s cubic-bezier(0.165, 0.84, 0.44, 1),
+        transform 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    opacity: 0;
+}
+
+.register-page__back-button:hover:before,
+.register-page__back-button:focus:before {
+    opacity: 0;
+    transform: scale(0.7);
+    transition: opacity 0.4s cubic-bezier(0.165, 0.84, 0.44, 1),
+        transform 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.register-page__back-button:hover:after,
+.register-page__back-button:focus:after {
+    opacity: 1;
+    transform: scale(1);
+    transition: opacity 0.4s cubic-bezier(0.77, 0, 0.175, 1) 80ms,
+        transform 0.5s cubic-bezier(0.455, 0.03, 0.515, 0.955) 80ms;
+}
+
+.register-page__back-button:hover ion-icon,
+.register-page__back-button:focus ion-icon {
+    color: #96daf0;
+}
+
+@media (max-width: 768px) {
+    .register-page__wrapper {
+        width: 90%;
+        max-width: 400px;
+    }
+
+    .register-page__back-button {
+        bottom: 20px;
+        left: 20px;
+        width: 48px;
+        height: 48px;
+    }
+
+    .register-page__back-button ion-icon {
+        font-size: 20px;
+    }
+}

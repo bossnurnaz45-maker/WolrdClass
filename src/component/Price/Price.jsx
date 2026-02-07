@@ -35,7 +35,7 @@ function Price() {
     ]
 
     return (
-        <section className="price">
+        <section className="price" id='price'>
             <div className="price__container">
                 <div className="price__header">
                     <h2 className="price__title">Выберите свой абонемент</h2>
@@ -88,9 +88,7 @@ function Price() {
                                             </div>
                                             <div className="price__description">{tab.description}</div>
                                             <div className="price__freeze">{tab.freeze}</div>
-                                            <div className="price__read-more">
-                                                <a href="#0" className="price__link">Купить -&gt;</a>
-                                            </div>
+                                            
                                         </div>
                                     </article>
                                 ))}

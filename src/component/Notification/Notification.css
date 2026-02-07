@@ -1,0 +1,122 @@
+.notification {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    min-width: 300px;
+    max-width: 500px;
+    padding: 16px 20px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    z-index: 10000;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    animation: notification__slide-in 0.3s ease-out;
+    border-left: 4px solid #E94B3C;
+}
+
+.notification--success {
+    border-left-color: #4caf50;
+}
+
+.notification--warning {
+    border-left-color: #ff9800;
+}
+
+.notification--error {
+    border-left-color: #E94B3C;
+}
+
+@keyframes notification__slide-in {
+    from {
+        transform: translateX(400px);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+.notification__content {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex: 1;
+}
+
+.notification__icon {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    font-weight: bold;
+    color: white;
+    flex-shrink: 0;
+}
+
+.notification--success .notification__icon {
+    background-color: #4caf50;
+}
+
+.notification--warning .notification__icon {
+    background-color: #ff9800;
+}
+
+.notification--error .notification__icon {
+    background-color: #E94B3C;
+}
+
+.notification__message {
+    color: #1a1a1a;
+    font-size: 14px;
+    line-height: 1.5;
+    flex: 1;
+}
+
+.notification__close {
+    background: none;
+    border: none;
+    font-size: 24px;
+    color: #999;
+    cursor: pointer;
+    padding: 0;
+    width: 24px;
+    height: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: color 0.2s ease;
+    flex-shrink: 0;
+}
+
+.notification__close:hover {
+    color: #1a1a1a;
+}
+
+@media (max-width: 768px) {
+    .notification {
+        top: 10px;
+        right: 10px;
+        left: 10px;
+        min-width: auto;
+        max-width: none;
+    }
+
+    @keyframes notification__slide-in {
+        from {
+            transform: translateY(-100px);
+            opacity: 0;
+        }
+        to {
+            transform: translateY(0);
+            opacity: 1;
+        }
+    }
+}
+

@@ -25,7 +25,7 @@ function Coach() {
     }
 
     return (
-        <section className="coach">
+        <section className="coach" id='coach'>
             <div className="coach__container">
                 <h1 className="coach__title">Наши Тренера</h1>
                 <div className="coach__slider">
@@ -52,12 +52,6 @@ function Coach() {
                                         <p className="coach__card-age">Возраст: {coach.age}</p>
                                         <p className="coach__card-exp">{coach.exp}</p>
                                         <p className="coach__card-info-text">{coach.info}</p>
-                                        <a href="#" className="coach__card-link">
-                                            Записаться
-                                            <span className="material-symbols-outlined">
-                                                arrow_right_alt
-                                            </span>
-                                        </a>
                                     </div>
                                 </div>
                             ))}

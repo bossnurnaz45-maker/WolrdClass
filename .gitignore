@@ -12,6 +12,14 @@ dist
 dist-ssr
 *.local
 
+# Environment and secrets
+.env
+.env.local
+.env.*.local
+
+# Mobile app (removed)
+mobile/
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
